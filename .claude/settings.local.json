@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(pip install:*)",
+      "Bash(python run:*)",
+      "Bash(set OPENAI_API_KEY=)",
+      "Bash(set CLAUDE_API_KEY=)",
+      "Bash(taskkill:*)",
+      "Bash(python test:*)",
+      "Bash(curl:*)",
+      "Bash(python:*)",
+      "Bash(D:DSAIESGenvScriptsactivate.bat)",
+      "Bash(del debug_server.py test_simple_server.py test_single_api.py)",
+      "Bash(rm:*)",
+      "Bash(dir:*)",
+      "Bash(\"D:\\DSAI\\ESG\\env\\Scripts\\activate.bat\")",
+      "Bash(\"D:\\DSAI\\ESG\\env\\Scripts\\python.exe\" --version)",
+      "Bash(\"D:\\DSAI\\ESG\\env\\Scripts\\pip.exe\" list)"
+    ],
+    "deny": []
+  }
+}

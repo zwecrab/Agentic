@@ -1,0 +1,1 @@
+"""Data models for the document-to-CSV extraction application."""

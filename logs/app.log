@@ -1,0 +1,71 @@
+2025-08-05 12:34:55 | INFO     | app.core.logging:setup_logging:74 | Logging configured successfully
+2025-08-05 12:34:58 | INFO     | app.core.logging:setup_logging:74 | Logging configured successfully
+2025-08-05 12:34:58 | INFO     | app.main:lifespan:32 | Starting Document-to-CSV Extraction Service...
+2025-08-05 12:34:58 | INFO     | app.services.registry:initialize:35 | Initializing AI service registry...
+2025-08-05 12:34:58 | INFO     | app.services.gemini_service:__init__:65 | Gemini service initialized successfully
+2025-08-05 12:35:05 | ERROR    | app.services.gemini_service:is_available:187 | Gemini service availability check failed: RetryError[<Future at 0x2413f99edb0 state=finished raised RateLimitError>]
+2025-08-05 12:35:05 | ERROR    | app.services.gemini_service:create_gemini_service:546 | Gemini service is not available
+2025-08-05 12:35:05 | ERROR    | app.services.registry:_initialize_gemini:166 | ✗ Failed to initialize Gemini service (REQUIRED)
+2025-08-05 12:35:05 | INFO     | app.services.registry:_initialize_optional_services:191 | ○ OpenAI service not configured (optional)
+2025-08-05 12:35:05 | INFO     | app.services.registry:_initialize_optional_services:210 | ○ Claude service not configured (optional)
+2025-08-05 12:35:05 | INFO     | app.services.registry:_log_initialization_status:259 | === AI Service Registry Initialization Complete ===
+2025-08-05 12:35:05 | INFO     | app.services.registry:_log_initialization_status:264 | ✗ GEMINI: UNAVAILABLE (REQUIRED)
+2025-08-05 12:35:05 | INFO     | app.services.registry:_log_initialization_status:264 | ○ OPENAI: NOT_CONFIGURED (OPTIONAL)
+2025-08-05 12:35:05 | INFO     | app.services.registry:_log_initialization_status:264 | ○ ANTHROPIC: NOT_CONFIGURED (OPTIONAL)
+2025-08-05 12:35:05 | INFO     | app.services.registry:_log_initialization_status:272 | 🚀 Running in MULTI-API MODE (0 services)
+2025-08-05 12:35:05 | INFO     | app.services.registry:_log_initialization_status:273 |    • Enhanced accuracy and reliability available
+2025-08-05 12:35:05 | INFO     | app.services.registry:_log_initialization_status:275 | ====================================================
+2025-08-05 12:35:05 | ERROR    | app.main:lifespan:47 | ✗ Application startup failed: GEMINI_API_KEY is required. The system cannot function without it. Please set your Gemini API key in the .env file or environment variables.
+2025-08-05 12:36:25 | INFO     | app.core.logging:setup_logging:74 | Logging configured successfully
+2025-08-05 12:36:25 | INFO     | app.main:lifespan:32 | Starting Document-to-CSV Extraction Service...
+2025-08-05 12:36:25 | INFO     | app.services.registry:initialize:35 | Initializing AI service registry...
+2025-08-05 12:36:25 | INFO     | app.services.gemini_service:__init__:65 | Gemini service initialized successfully
+2025-08-05 12:36:32 | ERROR    | app.services.gemini_service:is_available:187 | Gemini service availability check failed: RetryError[<Future at 0x25473bd05f0 state=finished raised RateLimitError>]
+2025-08-05 12:36:32 | ERROR    | app.services.gemini_service:create_gemini_service:546 | Gemini service is not available
+2025-08-05 12:36:32 | ERROR    | app.services.registry:_initialize_gemini:166 | ✗ Failed to initialize Gemini service (REQUIRED)
+2025-08-05 12:36:32 | INFO     | app.services.registry:_initialize_optional_services:191 | ○ OpenAI service not configured (optional)
+2025-08-05 12:36:32 | INFO     | app.services.registry:_initialize_optional_services:210 | ○ Claude service not configured (optional)
+2025-08-05 12:36:32 | INFO     | app.services.registry:_log_initialization_status:259 | === AI Service Registry Initialization Complete ===
+2025-08-05 12:36:32 | INFO     | app.services.registry:_log_initialization_status:264 | ✗ GEMINI: UNAVAILABLE (REQUIRED)
+2025-08-05 12:36:32 | INFO     | app.services.registry:_log_initialization_status:264 | ○ OPENAI: NOT_CONFIGURED (OPTIONAL)
+2025-08-05 12:36:32 | INFO     | app.services.registry:_log_initialization_status:264 | ○ ANTHROPIC: NOT_CONFIGURED (OPTIONAL)
+2025-08-05 12:36:32 | INFO     | app.services.registry:_log_initialization_status:272 | 🚀 Running in MULTI-API MODE (0 services)
+2025-08-05 12:36:32 | INFO     | app.services.registry:_log_initialization_status:273 |    • Enhanced accuracy and reliability available
+2025-08-05 12:36:32 | INFO     | app.services.registry:_log_initialization_status:275 | ====================================================
+2025-08-05 12:36:32 | ERROR    | app.main:lifespan:47 | ✗ Application startup failed: GEMINI_API_KEY is required. The system cannot function without it. Please set your Gemini API key in the .env file or environment variables.
+2025-08-05 12:36:48 | INFO     | app.core.logging:setup_logging:74 | Logging configured successfully
+2025-08-05 12:36:50 | INFO     | app.core.logging:setup_logging:74 | Logging configured successfully
+2025-08-05 12:36:51 | INFO     | app.main:lifespan:32 | Starting Document-to-CSV Extraction Service...
+2025-08-05 12:36:51 | INFO     | app.services.registry:initialize:35 | Initializing AI service registry...
+2025-08-05 12:36:51 | INFO     | app.services.gemini_service:__init__:65 | Gemini service initialized successfully
+2025-08-05 12:36:58 | ERROR    | app.services.gemini_service:is_available:187 | Gemini service availability check failed: RetryError[<Future at 0x1856a8a3bc0 state=finished raised RateLimitError>]
+2025-08-05 12:36:58 | ERROR    | app.services.gemini_service:create_gemini_service:546 | Gemini service is not available
+2025-08-05 12:36:58 | ERROR    | app.services.registry:_initialize_gemini:166 | ✗ Failed to initialize Gemini service (REQUIRED)
+2025-08-05 12:36:58 | INFO     | app.services.registry:_initialize_optional_services:191 | ○ OpenAI service not configured (optional)
+2025-08-05 12:36:58 | INFO     | app.services.registry:_initialize_optional_services:210 | ○ Claude service not configured (optional)
+2025-08-05 12:36:58 | INFO     | app.services.registry:_log_initialization_status:259 | === AI Service Registry Initialization Complete ===
+2025-08-05 12:36:58 | INFO     | app.services.registry:_log_initialization_status:264 | ✗ GEMINI: UNAVAILABLE (REQUIRED)
+2025-08-05 12:36:58 | INFO     | app.services.registry:_log_initialization_status:264 | ○ OPENAI: NOT_CONFIGURED (OPTIONAL)
+2025-08-05 12:36:58 | INFO     | app.services.registry:_log_initialization_status:264 | ○ ANTHROPIC: NOT_CONFIGURED (OPTIONAL)
+2025-08-05 12:36:58 | INFO     | app.services.registry:_log_initialization_status:272 | 🚀 Running in MULTI-API MODE (0 services)
+2025-08-05 12:36:58 | INFO     | app.services.registry:_log_initialization_status:273 |    • Enhanced accuracy and reliability available
+2025-08-05 12:36:58 | INFO     | app.services.registry:_log_initialization_status:275 | ====================================================
+2025-08-05 12:36:58 | ERROR    | app.main:lifespan:47 | ✗ Application startup failed: GEMINI_API_KEY is required. The system cannot function without it. Please set your Gemini API key in the .env file or environment variables.
+2025-08-05 12:37:59 | INFO     | app.core.logging:setup_logging:74 | Logging configured successfully
+2025-08-05 12:38:00 | INFO     | app.core.logging:setup_logging:74 | Logging configured successfully
+2025-08-05 12:38:00 | INFO     | app.main:lifespan:32 | Starting Document-to-CSV Extraction Service...
+2025-08-05 12:38:00 | INFO     | app.services.registry:initialize:35 | Initializing AI service registry...
+2025-08-05 12:38:00 | INFO     | app.services.gemini_service:__init__:65 | Gemini service initialized successfully
+2025-08-05 12:38:07 | ERROR    | app.services.gemini_service:is_available:187 | Gemini service availability check failed: RetryError[<Future at 0x2afffcbb8f0 state=finished raised RateLimitError>]
+2025-08-05 12:38:07 | ERROR    | app.services.gemini_service:create_gemini_service:546 | Gemini service is not available
+2025-08-05 12:38:07 | ERROR    | app.services.registry:_initialize_gemini:166 | ✗ Failed to initialize Gemini service (REQUIRED)
+2025-08-05 12:38:07 | INFO     | app.services.registry:_initialize_optional_services:191 | ○ OpenAI service not configured (optional)
+2025-08-05 12:38:07 | INFO     | app.services.registry:_initialize_optional_services:210 | ○ Claude service not configured (optional)
+2025-08-05 12:38:07 | INFO     | app.services.registry:_log_initialization_status:259 | === AI Service Registry Initialization Complete ===
+2025-08-05 12:38:07 | INFO     | app.services.registry:_log_initialization_status:264 | ✗ GEMINI: UNAVAILABLE (REQUIRED)
+2025-08-05 12:38:07 | INFO     | app.services.registry:_log_initialization_status:264 | ○ OPENAI: NOT_CONFIGURED (OPTIONAL)
+2025-08-05 12:38:07 | INFO     | app.services.registry:_log_initialization_status:264 | ○ ANTHROPIC: NOT_CONFIGURED (OPTIONAL)
+2025-08-05 12:38:07 | INFO     | app.services.registry:_log_initialization_status:272 | 🚀 Running in MULTI-API MODE (0 services)
+2025-08-05 12:38:07 | INFO     | app.services.registry:_log_initialization_status:273 |    • Enhanced accuracy and reliability available
+2025-08-05 12:38:07 | INFO     | app.services.registry:_log_initialization_status:275 | ====================================================
+2025-08-05 12:38:07 | ERROR    | app.main:lifespan:47 | ✗ Application startup failed: GEMINI_API_KEY is required. The system cannot function without it. Please set your Gemini API key in the .env file or environment variables.

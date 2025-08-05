@@ -1,0 +1,16 @@
+2025-08-05 12:35:05 | ERROR    | app.services.gemini_service:is_available:187 | Gemini service availability check failed: RetryError[<Future at 0x2413f99edb0 state=finished raised RateLimitError>] | {'name': 'app.services.gemini_service'}
+2025-08-05 12:35:05 | ERROR    | app.services.gemini_service:create_gemini_service:546 | Gemini service is not available | {'name': 'app.services.gemini_service'}
+2025-08-05 12:35:05 | ERROR    | app.services.registry:_initialize_gemini:166 | ✗ Failed to initialize Gemini service (REQUIRED) | {'name': 'app.services.registry'}
+2025-08-05 12:35:05 | ERROR    | app.main:lifespan:47 | ✗ Application startup failed: GEMINI_API_KEY is required. The system cannot function without it. Please set your Gemini API key in the .env file or environment variables. | {'name': 'app.main'}
+2025-08-05 12:36:32 | ERROR    | app.services.gemini_service:is_available:187 | Gemini service availability check failed: RetryError[<Future at 0x25473bd05f0 state=finished raised RateLimitError>] | {'name': 'app.services.gemini_service'}
+2025-08-05 12:36:32 | ERROR    | app.services.gemini_service:create_gemini_service:546 | Gemini service is not available | {'name': 'app.services.gemini_service'}
+2025-08-05 12:36:32 | ERROR    | app.services.registry:_initialize_gemini:166 | ✗ Failed to initialize Gemini service (REQUIRED) | {'name': 'app.services.registry'}
+2025-08-05 12:36:32 | ERROR    | app.main:lifespan:47 | ✗ Application startup failed: GEMINI_API_KEY is required. The system cannot function without it. Please set your Gemini API key in the .env file or environment variables. | {'name': 'app.main'}
+2025-08-05 12:36:58 | ERROR    | app.services.gemini_service:is_available:187 | Gemini service availability check failed: RetryError[<Future at 0x1856a8a3bc0 state=finished raised RateLimitError>] | {'name': 'app.services.gemini_service'}
+2025-08-05 12:36:58 | ERROR    | app.services.gemini_service:create_gemini_service:546 | Gemini service is not available | {'name': 'app.services.gemini_service'}
+2025-08-05 12:36:58 | ERROR    | app.services.registry:_initialize_gemini:166 | ✗ Failed to initialize Gemini service (REQUIRED) | {'name': 'app.services.registry'}
+2025-08-05 12:36:58 | ERROR    | app.main:lifespan:47 | ✗ Application startup failed: GEMINI_API_KEY is required. The system cannot function without it. Please set your Gemini API key in the .env file or environment variables. | {'name': 'app.main'}
+2025-08-05 12:38:07 | ERROR    | app.services.gemini_service:is_available:187 | Gemini service availability check failed: RetryError[<Future at 0x2afffcbb8f0 state=finished raised RateLimitError>] | {'name': 'app.services.gemini_service'}
+2025-08-05 12:38:07 | ERROR    | app.services.gemini_service:create_gemini_service:546 | Gemini service is not available | {'name': 'app.services.gemini_service'}
+2025-08-05 12:38:07 | ERROR    | app.services.registry:_initialize_gemini:166 | ✗ Failed to initialize Gemini service (REQUIRED) | {'name': 'app.services.registry'}
+2025-08-05 12:38:07 | ERROR    | app.main:lifespan:47 | ✗ Application startup failed: GEMINI_API_KEY is required. The system cannot function without it. Please set your Gemini API key in the .env file or environment variables. | {'name': 'app.main'}
